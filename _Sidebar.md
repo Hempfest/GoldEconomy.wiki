@@ -1,4 +1,5 @@
 _**Table of contents**_
+---
    - [**[Home]**](https://github.com/Hempfest/GoldEconomy/wiki)
       - [*[Commands]*](https://github.com/Hempfest/GoldEconomy/wiki/Commands) - **Help with basic command structure**
       - [*[Custom Currency]*](https://github.com/Hempfest/GoldEconomy/wiki/Custom-Currency-Items) - **Configuring custom currency**
