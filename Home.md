@@ -1,2 +1,4 @@
 # Welcome to the GoldEconomy wiki!
-Work-in-progress
+
+## For information about how to run commands:
+Check out the [Commands](Commands) page on the right.
