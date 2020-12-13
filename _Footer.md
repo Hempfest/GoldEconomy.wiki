@@ -1,1 +1,1 @@
-We hope you enjoy GoldEconomy and hope to provide you the best chance to do so by providing up-to-date documentation. If there is anything you would like to see added, let us know!
+We hope you enjoy GoldEconomy and hope to provide you the best chance to do so by providing up-to-date documentation. If there is anything you would like to see covered in greater detail, let us know!
